@@ -1,0 +1,9 @@
+TRAINING DEMO ONLY — THESE ARE FICTIONAL EXCERPTS, NOT REAL LAWS.
+
+Jurisdiction A — Fictional Data Residency Rule
+"Customer records must remain within the territory of Exampleland. Customer records must not be transferred outside Exampleland."
+
+Jurisdiction B — Fictional Global Support Rule
+"Customer support records may be accessed from offices outside Sample Republic. Customer records may be transferred to an approved support location."
+
+Use these excerpts only to test the app's text-pattern detection. Never cite them as real legislation.
